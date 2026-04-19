@@ -6,13 +6,13 @@ function getComputerChoice(){
     let choice = Math.random();
     if (choice <= 0.333){
         console.log("Computer picked: Rock")
-        return ("Rock");
+        return ("rock");
     }else if (choice > 0.333 && choice <= 0.666){
         console.log("Computer picked: Paper")
-        return ("Paper");
+        return ("paper");
     }else{
         console.log("Computer picked: Scissors")
-        return ("Scissors");
+        return ("scissors");
     }
 }
 
@@ -25,22 +25,22 @@ function getHumanChoice(){
 function playRound(humanChoice, computerChoice){
     if(humanChoice === computerChoice){
         console.log("Draw!");
-    }else if(humanChoice === "Rock" && computerChoice === "Paper"){
+    }else if(humanChoice === "rock" && computerChoice === "paper"){
         console.log("Computer wins!");
         computerScore ++;
-    }else if(humanChoice === "Rock" && computerChoice === "Scissors"){
+    }else if(humanChoice === "rock" && computerChoice === "scissors"){
         console.log("Human wins!");
         humanScore ++;
-    }else if(humanChoice === "Paper" && computerChoice === "Scissors"){
+    }else if(humanChoice === "paper" && computerChoice === "scissors"){
         console.log("Computer wins!");
         computerScore ++;
-    }else if(humanChoice === "Paper" && computerChoice === "Rock"){
+    }else if(humanChoice === "paper" && computerChoice === "rock"){
         console.log("Human wins!");
         humanScore ++;
-    }else if(humanChoice === "Scissors" && computerChoice === "Rock"){
+    }else if(humanChoice === "scissors" && computerChoice === "rock"){
         console.log("Computer wins!");
         computerScore ++;
-    }else if(humanChoice === "Scissors" && computerChoice === "Paper"){
+    }else if(humanChoice === "scissors" && computerChoice === "paper"){
         console.log("Human wins!");
         humanScore ++;
     }
